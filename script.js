@@ -1,6 +1,3 @@
-// ==============================
-// Cash Flow Dashboard - Part 1
-// ==============================
 
 // Get Elements
 const downloadBtn = document.getElementById("downloadBtn");
@@ -24,9 +21,8 @@ const warningMessage = document.getElementById("warningMessage");
 let salary = Number(localStorage.getItem("salary")) || 0;
 let expenses = JSON.parse(localStorage.getItem("expenses")) || [];
 
-// ----------------------------
 // Update Dashboard
-// ----------------------------
+
 
 function updateDashboard() {
 
@@ -56,9 +52,8 @@ function updateDashboard() {
 
 }
 
-// ----------------------------
-// Render Expense Table
-// ----------------------------
+
+// Render Expense Table 
 
 function renderExpenses(){
 
@@ -84,9 +79,8 @@ function renderExpenses(){
 
 }
 
-// ----------------------------
+
 // Save Salary
-// ----------------------------
 
 salaryForm.addEventListener("submit",function(e){
 
@@ -111,9 +105,8 @@ salaryForm.addEventListener("submit",function(e){
 
 });
 
-// ----------------------------
+
 // Add Expense
-// ----------------------------
 
 expenseForm.addEventListener("submit",function(e){
 
@@ -150,9 +143,7 @@ expenseForm.addEventListener("submit",function(e){
 
 });
 
-// ----------------------------
 // Delete Expense
-// ----------------------------
 
 function deleteExpense(index){
 
@@ -166,9 +157,8 @@ function deleteExpense(index){
 
 }
 
-// ----------------------------
+
 // Initial Load
-// ----------------------------
 
 renderExpenses();
 
@@ -176,11 +166,9 @@ updateDashboard();
 
 
 
-// paret 2
-// ----------------------------
-// Update Chart
-// ----------------------------
+// part 2
 
+// Update Chart
 function updateChart() {
 
     const totalExpense = expenses.reduce((sum, item) => sum + item.amount, 0);
@@ -238,9 +226,7 @@ function updateChart() {
 
 //  part 3 
 
-// ----------------------------
 // Download PDF Report
-// ----------------------------
 
 downloadBtn.addEventListener("click", function () {
 
